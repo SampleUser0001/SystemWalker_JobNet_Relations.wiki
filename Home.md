@@ -6,5 +6,5 @@ NET -> messagename
 
 jobname
 
-jobschmsgevent xxxxx:xxxx：コメント
+jobschmsgevent xxxxx:xxxx：コメント  
 半角スペースと半角セミコロンでsplitする。
